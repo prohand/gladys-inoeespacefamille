@@ -6,6 +6,8 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.6] - 2026-12-27
+
 ### Fixed
 
 - Memory growth: the date formatters are now reused instead of being created again for every date, which could fill the memory of the container over time.
@@ -50,7 +52,8 @@ All notable changes to this integration are documented here. The format follows
 - "Test the connection" button on the Configuration screen.
 - English, French, German and Spanish texts and documentation.
 
-[Unreleased]: https://github.com/prohand/gladys-inoeespacefamille/compare/v1.0.5...HEAD
+[Unreleased]: https://github.com/prohand/gladys-inoeespacefamille/compare/v1.0.6...HEAD
+[1.0.6]: https://github.com/prohand/gladys-inoeespacefamille/compare/v1.0.5...v1.0.6
 [1.0.5]: https://github.com/prohand/gladys-inoeespacefamille/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/prohand/gladys-inoeespacefamille/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/prohand/gladys-inoeespacefamille/compare/v1.0.2...v1.0.3
