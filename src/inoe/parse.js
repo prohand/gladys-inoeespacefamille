@@ -9,6 +9,8 @@
 // whole refresh.
 // -----------------------------------------------------------------------------
 
+import { dateFormatter } from '../dateFormatter.js';
+
 /**
  * An amount in euros, from "12.50", "12,50", "1 234,50 €" or a number.
  * @returns {number | null}
@@ -53,7 +55,7 @@ export function parseDay(value) {
 /** The calendar day of `date` in `timezone`, as YYYY-MM-DD. */
 export function localDay(date, timezone) {
   // en-CA formats as YYYY-MM-DD.
-  return new Intl.DateTimeFormat('en-CA', {
+  return dateFormatter('en-CA', {
     timeZone: timezone,
     year: 'numeric',
     month: '2-digit',
