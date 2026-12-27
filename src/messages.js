@@ -8,6 +8,7 @@
 import { localize, pick } from './i18n.js';
 import { INOE_ERRORS } from './inoe/client.js';
 import { describeBookings } from './inoe/parse.js';
+import { dateFormatter } from './dateFormatter.js';
 
 const LOCALES = { en: 'en-GB', fr: 'fr-FR', de: 'de-DE', es: 'es-ES' };
 
@@ -24,7 +25,7 @@ export function formatDay(day, language) {
   if (!day) {
     return '-';
   }
-  return new Intl.DateTimeFormat(LOCALES[language] ?? 'en-GB', {
+  return dateFormatter(LOCALES[language] ?? 'en-GB', {
     weekday: 'short',
     day: '2-digit',
     month: '2-digit',
@@ -34,7 +35,7 @@ export function formatDay(day, language) {
 
 /** A day (YYYY-MM-DD) in full: "Tuesday 27 October", "mardi 27 octobre". */
 export function formatLongDay(day, language) {
-  return new Intl.DateTimeFormat(LOCALES[language] ?? 'en-GB', {
+  return dateFormatter(LOCALES[language] ?? 'en-GB', {
     weekday: 'long',
     day: 'numeric',
     month: 'long',
